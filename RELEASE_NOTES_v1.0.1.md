@@ -8,6 +8,7 @@ Kaelo Android 正式版发布！
 - 支持局域网本地模型发现与 Basalt 控制台一键免密配对
 - 内置 7 大专业角色、通用/自定义技能、双层记忆与 MCP 工具生态
 - 支持图片/文件附件上传、多引擎联网搜索与 HTML 沙箱预览下载
+- 支持应用内检测 GitHub 新版本、流式下载、SHA-256 校验与一键安装（适配 Android 12–17）
 - 本地 Tink + Android Keystore 加密保存 API Key
 
 ### 安装说明
